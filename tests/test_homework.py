@@ -15,8 +15,8 @@ MODEL_COMPONENTS = [
     "RandomForestClassifier",
 ]
 SCORES = [
-    0.785,
-    0.673,
+    0.644,
+    0.644,
 ]
 METRICS = [
     {
@@ -31,15 +31,15 @@ METRICS = [
         "type": "metrics",
         "dataset": "test",
         "precision": 0.650,
-        "balanced_accuracy": 0.673,
-        "recall": 0.401,
-        "f1_score": 0.498,
+        "balanced_accuracy": 0.644,
+        "recall": 0.341,
+        "f1_score": 0.448,
     },
     {
         "type": "cm_matrix",
         "dataset": "train",
-        "true_0": {"predicted_0": 16060, "predicted_1": None},
-        "true_1": {"predicted_0": None, "predicted_1": 2740},
+        "true_0": {"predicted_0": 7071, "predicted_1": None},
+        "true_1": {"predicted_0": None, "predicted_1": 1902},
     },
     {
         "type": "cm_matrix",
